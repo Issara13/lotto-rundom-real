@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>✨ สุ่มเลขสายมู ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🔮 สุ่มเลขนำโชคสายมู 🔮</h1>
+  <div class="input-group">
+    <label>พิมพ์ชื่อของคุณ:</label><br>
+    <input type="text" id="username" placeholder="เช่น เธียรวิชญ์">
+  </div>
+
+  <div style="position: fixed; top: 20px; left: 20px; z-index: 999;">
+    <button onclick="window.location.href='https://puzzled-silly-wizard.glitch.me'">🔮 ไปดูดวง</button>
+  </div>
+
+  <div>
+    <button onclick="generatePersonalLotto()">เลขจากชื่อ</button>
+    <button onclick="generateTwoDigits()">เลข 2 ตัว</button>
+    <button onclick="generateThreeDigits()">เลข 3 ตัว</button>
+    <button onclick="generateLotto()">หวยชุด 6 ตัว</button>
+  </div>
+
+  <div class="number" id="result">✨ รอรับเลขมงคล ✨</div>
+
+  <div>
+    <button onclick="pickFromDatabase()">🎲 สุ่มจากเลขที่มีในแผง🎲</button>
+    <button id="confirmBtn" style="display: none;">✅ ยืนยันเลขนี้</button>
+    <p id="resultMsg" style="color: green;"></p>
+  </div>
+
+  <div class="chant" id="chant">📿 คาถา: “นะโมพุทธายะ ขอลาภจงมาหา”</div>
+  <button onclick="shareNumber()">🧧 แชร์เลขนี้ให้เพื่อน</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+body {
+  font-family: 'Prompt', sans-serif;
+  background: linear-gradient(to bottom right, #5e2b97, #ffcc70);
+  color: #fff;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.input-group {
+  margin: 20px auto;
+}
+
+input[type="text"] {
+  font-size: 18px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  width: 80%;
+  max-width: 300px;
+}
+
+button {
+  font-size: 18px;
+  margin: 10px;
+  padding: 10px 20px;
+  background-color: #ffd700;
+  color: #5e2b97;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #ffe066;
+}
+
+.number {
+  font-size: 32px;
+  margin-top: 30px;
+  color: #fffbea;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 16px;
+  display: inline-block;
+  white-space: pre-wrap;
+}
+
+.chant {
+  margin-top: 15px;
+  font-size: 20px;
+  color: #fffae5;
+  font-style: italic;
+}
